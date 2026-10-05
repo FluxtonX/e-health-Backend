@@ -5,13 +5,9 @@ node_modules/
 dist/
 
 # Environment
-.env
-.env.local
-.env.production
 
 # IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 
@@ -28,3 +24,4 @@ coverage/
 
 # Prisma
 prisma/migrations/*/migration_lock.toml
+config.bat
